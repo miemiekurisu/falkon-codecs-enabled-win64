@@ -8,10 +8,11 @@ Unofficial Windows x64 builds of [Falkon](https://www.falkon.org/) web browser w
 
 | Field | Value |
 |-------|-------|
-| Build ID | v26.11.71-codecs.1.proxypatched |
+| Build ID | v27.03.70-codecs.1.proxypatched |
 | Builder | miemiekurisu |
 | Qt Version | 6.11.0 |
-| Falkon Version | 26.11.71 |
+| Falkon Version | 27.03.70 |
+| Falkon Commit | `a6a1e0c7bbca1df5144cfc6a002783f1a863746c` |
 | Platform | Windows 10/11 x64 |
 | Compiler | MSVC 2022 x64 |
 | Codecs | proprietary_codecs, rtc_use_h264, ffmpeg_branding=Chrome |
@@ -20,8 +21,8 @@ Unofficial Windows x64 builds of [Falkon](https://www.falkon.org/) web browser w
 
 | File | SHA256 |
 |------|--------|
-| [ZIP](https://github.com/miemiekurisu/falkon-codecs-enabled-win64/releases/download/v26.11.71-codecs.1.proxypatched/falkon-codecs-win64-v26.11.71-codecs.1.proxypatched.zip) | `bbe009aac96bfe93797578d4650ebd8f2ed8ea79db8985ecd9a69209a5986d55` |
-| [7z](https://github.com/miemiekurisu/falkon-codecs-enabled-win64/releases/download/v26.11.71-codecs.1.proxypatched/falkon-codecs-win64-v26.11.71-codecs.1.proxypatched.7z) | `9507a17515d4ba003b3b8772acd3cecc57ab1dd9dc1c02d2cfb6ca1acc7a52a4` |
+| [ZIP](https://github.com/miemiekurisu/falkon-codecs-enabled-win64/releases/download/v27.03.70-codecs.1.proxypatched/falkon-codecs-win64-v27.03.70-codecs.1.proxypatched.zip) | `73e48ab7822dd8112b7acc5a6d85bdac54a98443ea8b2a760f7611a512cd3eb7` |
+| [7z](https://github.com/miemiekurisu/falkon-codecs-enabled-win64/releases/download/v27.03.70-codecs.1.proxypatched/falkon-codecs-win64-v27.03.70-codecs.1.proxypatched.7z) | `35aaf9d0e8c9b836b1fb8f5e4c4885435a8b49c2c22793e1084efc8c8b1d44a4` |
 
 ## Differences from upstream
 
@@ -32,9 +33,10 @@ Unofficial Windows x64 builds of [Falkon](https://www.falkon.org/) web browser w
 - **Windows theme**: Navigation buttons use `qproperty-multiIcon` with chrome-style PNGs for reliable rendering without system icon theme
 - **Build info**: `about:falkon` page and About dialog display build metadata
 
-Known limitations of the proxy takeover: bypass lists and per-URL auto-switch rules
-are not supported by the QtWebEngine application-proxy path; already established
-keep-alive connections keep their original route until they close.
+Known limitations of the proxy takeover: per-URL auto-switch rules are not
+supported by the QtWebEngine application-proxy path; proxy bypass lists are
+supported through the patched QtWebEngine (`FALKON_PROXY_BYPASS`); already
+established keep-alive connections keep their original route until they close.
 
 ## License
 

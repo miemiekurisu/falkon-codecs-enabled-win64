@@ -31,8 +31,8 @@
 // === BUILD CONFIGURATION — update per release ===
 #define CODEC_BUILD_NAME     "Falkon Windows x64 Codec Build"
 #define CODEC_BUILDER        "miemiekurisu"
-#define CODEC_BUILD_ID       "v26.11.71-codecs.1.proxypatched"
-#define CODEC_RELEASE_URL    "https://github.com/miemiekurisu/falkon-codecs-enabled-win64/releases/tag/v26.11.71-codecs.1.proxypatched"
+#define CODEC_BUILD_ID       "v27.03.70-codecs.1.proxypatched"
+#define CODEC_RELEASE_URL    "https://github.com/miemiekurisu/falkon-codecs-enabled-win64/releases/tag/v27.03.70-codecs.1.proxypatched"
 #define CODEC_WIN_SDK        "10.0.26100.0"
 
 AboutDialog::AboutDialog(QWidget* parent)

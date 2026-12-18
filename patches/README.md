@@ -29,9 +29,11 @@ comments when re-applying after an upstream update:
    `FALKON_PLUGIN_PATH` block)
    - prepends `<appdir>/../lib/plugins` to the plugin search path so the
      deployed zip finds its plugins without build-machine paths
-   - related build-script change: `30_deploy_falkon.cmd` copies
-     `%QT_CODEC%\plugins\*.dll` into `lib\plugins\` and `bin\plugins\`
-     (bin\plugins keeps portable mode working too)
+   - related build-script change: `30_deploy_falkon.cmd` copies the freshly
+     installed extension plugins from `%FALKON_INSTALL%\lib\plugins\*.dll`
+     into `lib\plugins\` and `bin\plugins\` (bin\plugins keeps portable mode
+     working too). Never source them from `%QT_CODEC%\plugins`: stale copies
+     may linger there and silently overwrite the new build.
 4. `falkon\src\lib\network\networkmanager.cpp` (function `loadSettings`)
    - while `Web-Proxy/Takeover=true` in the profile settings.ini, the
      preferences-page proxy configuration is NOT applied at all, so saving

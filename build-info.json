@@ -1,10 +1,11 @@
 {
-  "build_id": "26.11.71-codecs.1.proxypatched",
+  "build_id": "27.03.70-codecs.1.proxypatched",
   "builder": "miemiekurisu",
   "qt_version": "6.11.0",
-  "date": "2026-10-24",
+  "date": "2026-12-18",
   "platform": "Windows 10/11 x64",
   "codecs": "proprietary_codecs, rtc_use_h264, ffmpeg_branding=Chrome",
-  "falkon_version": "26.11.71",
+  "falkon_version": "27.03.70",
+  "falkon_commit": "a6a1e0c7bbca1df5144cfc6a002783f1a863746c",
   "notes": "Unofficial third-party build with proprietary codec support and ProxySwitcher plugin"
 }
